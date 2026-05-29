@@ -1,8 +1,8 @@
-# 📈 Stock Prediction using Linear Regression
+# Stock Prediction using Linear Regression
 
 A machine learning project that predicts stock prices using the Linear Regression algorithm. The model is trained on historical stock market data to identify trends and estimate future stock values.
 
-## 🚀 Features
+##  Features
 
 * Data preprocessing and visualization
 * Linear Regression model implementation
@@ -10,7 +10,7 @@ A machine learning project that predicts stock prices using the Linear Regressio
 * Model evaluation using performance metrics
 * Easy-to-understand workflow for beginners
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 * Python
 * NumPy
@@ -19,7 +19,7 @@ A machine learning project that predicts stock prices using the Linear Regressio
 * Scikit-learn
 * Jupyter Notebook
 
-## 📊 Project Workflow
+##  Project Workflow
 
 1. Collect historical stock data
 2. Clean and preprocess the dataset
@@ -27,7 +27,7 @@ A machine learning project that predicts stock prices using the Linear Regressio
 4. Evaluate model performance
 5. Predict future stock prices
 
-## ▶️ Getting Started
+##  Getting Started
 
 Clone the repository:
 
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 
 Run the notebook or Python script to train the model and generate predictions.
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 * Add advanced ML models such as Random Forest and XGBoost
 * Integrate real-time stock market data
